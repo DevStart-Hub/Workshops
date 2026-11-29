@@ -37,14 +37,8 @@ website:
       - href: https://devstart.org/
         text: DevStart
 
-      - text: "Current Workshops"
-        menu:
-          - href: Workshops/2026_Chieti/index.qmd
-            text: "Chieti University 2026"
-          - href: Workshops/2026_BCCCD/index.qmd
-            text: "BCCCD 2026"
-          - href: Workshops/2026_DevWorkEye/index.qmd
-            text: "Developmental Eye-tracking workshop 2026"
+      - href: index.qmd#our-workshops
+        text: "Current Workshops"
 
       # - text: "Past Workshops"
       #   menu:

@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "DevStart Workshops",
     "section": "",
-    "text": "DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, and programming for cognitive scientists. The topics of our workshops are always covered on DevStart too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series).  This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources."
+    "text": "DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, programming, and computational modelling for cognitive scientists. The topics of our workshops are always covered on DevStart too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series).  This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources."
   },
   {
-    "objectID": "index.html#our-workshops-past-and-future",
-    "href": "index.html#our-workshops-past-and-future",
+    "objectID": "index.html#our-workshops",
+    "href": "index.html#our-workshops",
     "title": "DevStart Workshops",
-    "section": "Our workshops, past and future",
-    "text": "Our workshops, past and future\nIf you’re interested in our past events or you don’t want to miss our next ones, here’s a full list of our workshops:\n\n  \n\n    \n      \n        3-4 April, 2025\n        Birkbeck Uni (London)\n      \n      \n        \n        \n      \n      \n        Eye-tracking Workshop for Developmental Scientist\n        Our first eye-tracking workshop designed to guide developmental researchers through the complete workflow, from collecting eye-tracking data with infants and children to preprocessing and analyzing gaze data\n      \n    \n\n    \n      \n        12-13 Jan, 2026\n        Chieti Uni\n      \n      \n        \n        \n      \n      \n        A Practical Introduction to Eye-tracking for Developmental Science\n        Practical workshop focused on designing and implementing developmental eye-tracking studies. Features the first introduction of the DeToX Python package for streamlined data collection with Tobii eye trackers\n      \n    \n\n    \n      \n        01-15-26\n        BCCCD (Budapest)\n      \n      \n        \n        \n      \n      \n        Hands-on Generalized Mixed-Effects Models\n        Pre-BCCCD 2026 conference workshop providing hands-on training in generalized mixed-effects models for analyzing developmental and longitudinal data\n      \n    \n\n    \n      \n        06-07-26\n        ICIS (Panama)\n      \n      \n        \n        \n      \n      \n        From Screen to Scene: Shared Principles in Screen-Based and Head-Mounted Eye-Tracking\n        Half-day workshop comparing screen-based and head-mounted eye-tracking in infant research, focusing on shared analytical principles, system choice, AOIs, time windows, preprocessing strategies, and practical examples using real datasets and analysis scripts."
+    "section": "Our workshops",
+    "text": "Our workshops\n\n  \n\n    \n      \n        5 Feb, 2027\n        EXP 2027 (Pécs)\n      \n      \n        \n        \n      \n      \n        Introduction to Statistical Modelling for Cognitive Science\n        Covering linear models and generalised linear mixed-effects models, with a special focus on eye-tracking data. Participation in the conference is free of charge, and no registration fee will be required.\n        UpcomingClick to learn more\n      \n    \n\n    \n      \n        7 Jan, 2027\n        BCCCD (Budapest)\n      \n      \n        \n        \n      \n      \n        An Introduction to Computational Modelling of Cognition\n        BCCCD pre-conference workshop to understand, evaluate or start using computational models of cognition\n        UpcomingClick to register\n      \n    \n\n  \n    \n      \n        6 Jun, 2026\n        ICIS (Panama)\n      \n      \n        \n        \n      \n      \n        From Screen to Scene: Shared Principles in Screen-Based and Head-Mounted Eye-Tracking\n        Half-day workshop comparing screen-based and head-mounted eye-tracking in infant research, focusing on shared analytical principles, system choice, AOIs, time windows, preprocessing strategies, and practical examples using real datasets and analysis scripts.\n      \n    \n\n    \n      \n        15 Jan, 2026\n        BCCCD (Budapest)\n      \n      \n        \n        \n      \n      \n        Hands-On Generalized Mixed-Effects Models\n        BCCCD pre-conference workshop providing hands-on training in generalized mixed-effects models for analyzing developmental and longitudinal data\n      \n    \n\n    \n      \n        12-13 Jan, 2026\n        Chieti University\n      \n      \n        \n        \n      \n      \n        A Practical Introduction to Eye-Tracking for Developmental Science\n        Practical workshop focused on designing and implementing developmental eye-tracking studies. Features the first introduction of the DeToX Python package for streamlined data collection with Tobii eye trackers\n      \n    \n\n    \n      \n        3-4 Apr, 2025\n        Birkbeck University (London)\n      \n      \n        \n        \n      \n      \n        Eye-Tracking Workshop for Developmental Scientist\n        Our first eye-tracking workshop designed to guide developmental researchers through the complete workflow, from collecting eye-tracking data with infants and children to preprocessing and analyzing gaze data\n      \n    \n\n    \n      \n        Jan, 2025\n        BCCCD (Budapest)\n      \n      \n        \n        \n      \n      \n        Analyzing Pupillometric Data in R: A Hands-On Tutorial\n        BCCCD pre-conference workshop at Central European University, offering a hands-on tutorial on analyzing pupillometric data in R\n      \n    \n\n    \n      \n        Aug, 2024\n        MPI-EVA (Leipzig)\n      \n      \n        \n        \n      \n      \n        Hands-On: Eye-Tracking with Python\n        Part of the Bridging the Technological Gap Workshop at the Max Planck Institute for Evolutionary Anthropology (EVA): how to run an eye-tracking study in Python, interact with the eye-tracker, and extract and visualize meaningful measures from raw gaze data\n      \n    \n\n    \n      \n        Jan, 2024\n        BCCCD (Budapest)\n      \n      \n        \n        \n      \n      \n        Python Fundamentals for Eye-Tracking Research\n        BCCCD pre-conference workshop at Central European University, introducing the Python fundamentals needed for eye-tracking research\n      \n    \n\n  \n  \n    Past workshops"
   },
   {
     "objectID": "index.html#interested-in-hosting-a-workshop",
@@ -19,82 +19,6 @@
     "title": "DevStart Workshops",
     "section": "Interested in Hosting a Workshop?",
     "text": "Interested in Hosting a Workshop?\nDon’t see a workshop that fits your needs? We’d love to collaborate with you! Whether you’re organizing a conference, summer school, or institutional training event, we can design a customized workshop tailored to your group’s specific interests and skill levels.\nGet in touch:\n\nTommaso Ghilardi: t.ghilardi@bbk.ac.uk\nFrancesco Poli: francesco.poli@mrc-cbu.cam.ac.uk\nGiulia Serino: g.serino@bbk.ac.uk"
-  },
-  {
-    "objectID": "Workshops/2026_DevWorkEye/index.html",
-    "href": "Workshops/2026_DevWorkEye/index.html",
-    "title": "DevStart Workshops",
-    "section": "",
-    "text": "Eye-tracking Workshop\n      for\n      Developmental scientists"
-  },
-  {
-    "objectID": "Workshops/2026_DevWorkEye/index.html#details-are-coming-soon",
-    "href": "Workshops/2026_DevWorkEye/index.html#details-are-coming-soon",
-    "title": "DevStart Workshops",
-    "section": "DETAILS ARE COMING SOON…",
-    "text": "DETAILS ARE COMING SOON…"
-  },
-  {
-    "objectID": "Workshops/2026_Chieti/Program.html",
-    "href": "Workshops/2026_Chieti/Program.html",
-    "title": "Program",
-    "section": "",
-    "text": "This is our planned program for the workshop. However, we believe in keeping things interactive and responsive to the group’s needs, so we’ll adapt the schedule and content based on questions, interests, and how things unfold during the sessions.\n\n\nLearn how to collect data\n9:00 - 10:00: Python setup and troubleshooting\nEnsure Python environment is properly configured. If time permits, we’ll introduce Positron.\n10:00 - 11:30: Introduction to eye-tracking\nCore concepts and practical considerations:\n\nHow eye-tracking works and main measurement principles\nScreen-based vs. glasses-based systems (we’ll focus on screen-based)\nEnvironmental factors: room setup, lighting, participant positioning\nInfant-specific considerations: attention span, engagement strategies, developmental changes in vision\nAvailable measures and their applications (fixations, saccades, pupil size, AOIs)\n\nBreak\n11:45 - 12:30: Create a study in PsychoPy (Part 1)\nBuilding the basics: create window, load and display stimuli.\nLunch\n13:45 - 14:30: Create a study in PsychoPy (Part 2)\nStructure trials and finalize your experiment.\n14:30 - 15:15: Q&A - Experimental design\nCollaborative discussion about your experimental ideas and PsychoPy implementation strategies.\n15:15 - 15:45: Basics of tobii_research\nBrief overview of the Python library that powers eye-tracker communication.\nBreak\n16:00 - 17:00: Calibration and data collection using DeToX\nWe’ll introduce DeToX, our Python package for controlling Tobii eye-trackers in developmental research. Then we’ll dive into hands-on practice with calibration procedures and live data collection.\n17:00 - 17:30: Q&A - Eye-tracking interaction Open discussion for any remaining questions or clarifications.\n\n\n\nPreprocess the collected data\n9:30 - 10:00: Recap and Q&A\nReview Day 1 concepts and address any questions before diving into data processing.\n10:00 - 11:30: Extracting fixations from raw data using I2MC\nLearn to identify fixations from raw gaze coordinates using the I2MC algorithm (Identification by 2-Means Clustering).\nBreak\n11:45 - 12:30: Eye-tracking measures\nOverview of common dependent variables: dwell time, first fixation, number of fixations and preprocessing concepts: TOI, AOI.\nLunch\n14:00 - 15:30: Extract measures of interest (Part 1)\nHands-on practice extracting measures from your processed data.\nBreak\n15:45 - 16:45: Extract measures of interest (Part 2)\nHands-on practice extracting measures from your processed data.\n16:45 - 17:30: Final Q&A and wrap-up\nAddress remaining questions and discuss next steps for implementing eye-tracking in your own research.",
-    "crumbs": [
-      "DevStart",
-      "Workshop Program"
-    ]
-  },
-  {
-    "objectID": "Workshops/2026_Chieti/Program.html#program",
-    "href": "Workshops/2026_Chieti/Program.html#program",
-    "title": "Program",
-    "section": "",
-    "text": "This is our planned program for the workshop. However, we believe in keeping things interactive and responsive to the group’s needs, so we’ll adapt the schedule and content based on questions, interests, and how things unfold during the sessions.\n\n\nLearn how to collect data\n9:00 - 10:00: Python setup and troubleshooting\nEnsure Python environment is properly configured. If time permits, we’ll introduce Positron.\n10:00 - 11:30: Introduction to eye-tracking\nCore concepts and practical considerations:\n\nHow eye-tracking works and main measurement principles\nScreen-based vs. glasses-based systems (we’ll focus on screen-based)\nEnvironmental factors: room setup, lighting, participant positioning\nInfant-specific considerations: attention span, engagement strategies, developmental changes in vision\nAvailable measures and their applications (fixations, saccades, pupil size, AOIs)\n\nBreak\n11:45 - 12:30: Create a study in PsychoPy (Part 1)\nBuilding the basics: create window, load and display stimuli.\nLunch\n13:45 - 14:30: Create a study in PsychoPy (Part 2)\nStructure trials and finalize your experiment.\n14:30 - 15:15: Q&A - Experimental design\nCollaborative discussion about your experimental ideas and PsychoPy implementation strategies.\n15:15 - 15:45: Basics of tobii_research\nBrief overview of the Python library that powers eye-tracker communication.\nBreak\n16:00 - 17:00: Calibration and data collection using DeToX\nWe’ll introduce DeToX, our Python package for controlling Tobii eye-trackers in developmental research. Then we’ll dive into hands-on practice with calibration procedures and live data collection.\n17:00 - 17:30: Q&A - Eye-tracking interaction Open discussion for any remaining questions or clarifications.\n\n\n\nPreprocess the collected data\n9:30 - 10:00: Recap and Q&A\nReview Day 1 concepts and address any questions before diving into data processing.\n10:00 - 11:30: Extracting fixations from raw data using I2MC\nLearn to identify fixations from raw gaze coordinates using the I2MC algorithm (Identification by 2-Means Clustering).\nBreak\n11:45 - 12:30: Eye-tracking measures\nOverview of common dependent variables: dwell time, first fixation, number of fixations and preprocessing concepts: TOI, AOI.\nLunch\n14:00 - 15:30: Extract measures of interest (Part 1)\nHands-on practice extracting measures from your processed data.\nBreak\n15:45 - 16:45: Extract measures of interest (Part 2)\nHands-on practice extracting measures from your processed data.\n16:45 - 17:30: Final Q&A and wrap-up\nAddress remaining questions and discuss next steps for implementing eye-tracking in your own research.",
-    "crumbs": [
-      "DevStart",
-      "Workshop Program"
-    ]
-  },
-  {
-    "objectID": "Workshops/2026_BCCCD/index.html",
-    "href": "Workshops/2026_BCCCD/index.html",
-    "title": "DevStart Workshops",
-    "section": "",
-    "text": "Hands-on Generalized Mixed-Effects Models",
-    "crumbs": [
-      "Chieti's Workshop"
-    ]
-  },
-  {
-    "objectID": "Workshops/2026_BCCCD/index.html#about-the-workshop",
-    "href": "Workshops/2026_BCCCD/index.html#about-the-workshop",
-    "title": "DevStart Workshops",
-    "section": "About the Workshop",
-    "text": "About the Workshop\nThis workshop is part of the BCCCD 2026 conference pre-conference events and provides a hands-on introduction to Generalized Mixed-Effects Models (GLMMs) in R for developmental and comparative research.\nDevelopmental data are often messy: participants respond differently to stimuli, fatigue over trials, and outcomes are frequently non-normal (right-skewed reaction times, binary choices, count data). This workshop teaches you to build statistical models that match your data’s complexity—from simple linear models to GLMMs with appropriate distributions and random effects structures.\nWe’ll follow a hands-on, live-coding approach with micro-exercises using a “run → tweak → interpret” structure. Working primarily with eye-tracking data, the methods generalize to EEG, accuracy, and count data. All code will be shared for reuse in your own projects.\nBy the end, participants will be able to choose appropriate models for their data, specify random effects that match their design, and implement reproducible analysis pipelines for publication-ready results.\nYou can check the full workshop details and register through the:\n\nConference page",
-    "crumbs": [
-      "Chieti's Workshop"
-    ]
-  },
-  {
-    "objectID": "Workshops/2026_BCCCD/index.html#pre-workshop-preparation",
-    "href": "Workshops/2026_BCCCD/index.html#pre-workshop-preparation",
-    "title": "DevStart Workshops",
-    "section": "Pre-Workshop Preparation",
-    "text": "Pre-Workshop Preparation\nTo ensure a smooth workshop experience, please install the required software and download necessary materials beforehand. All setup instructions and resources are available below:\n\nSoftware & Materials",
-    "crumbs": [
-      "Chieti's Workshop"
-    ]
-  },
-  {
-    "objectID": "Workshops/2026_BCCCD/index.html#contact-us",
-    "href": "Workshops/2026_BCCCD/index.html#contact-us",
-    "title": "DevStart Workshops",
-    "section": "Contact Us",
-    "text": "Contact Us\nIf you have any questions or need assistance with setup before the workshop, please contact us:\n\nFrancesco Poli: francesco.poli@mrc-cbu.cam.ac.uk\nTommaso Ghilardi: t.ghilardi@bbk.ac.uk",
-    "crumbs": [
-      "Chieti's Workshop"
-    ]
   },
   {
     "objectID": "Workshops/2024_BTG/index.html",
@@ -147,6 +71,46 @@
     ]
   },
   {
+    "objectID": "Workshops/2026_BCCCD/index.html",
+    "href": "Workshops/2026_BCCCD/index.html",
+    "title": "DevStart Workshops",
+    "section": "",
+    "text": "Hands-on Generalized Mixed-Effects Models",
+    "crumbs": [
+      "Chieti's Workshop"
+    ]
+  },
+  {
+    "objectID": "Workshops/2026_BCCCD/index.html#about-the-workshop",
+    "href": "Workshops/2026_BCCCD/index.html#about-the-workshop",
+    "title": "DevStart Workshops",
+    "section": "About the Workshop",
+    "text": "About the Workshop\nThis workshop is part of the BCCCD 2026 conference pre-conference events and provides a hands-on introduction to Generalized Mixed-Effects Models (GLMMs) in R for developmental and comparative research.\nDevelopmental data are often messy: participants respond differently to stimuli, fatigue over trials, and outcomes are frequently non-normal (right-skewed reaction times, binary choices, count data). This workshop teaches you to build statistical models that match your data’s complexity—from simple linear models to GLMMs with appropriate distributions and random effects structures.\nWe’ll follow a hands-on, live-coding approach with micro-exercises using a “run → tweak → interpret” structure. Working primarily with eye-tracking data, the methods generalize to EEG, accuracy, and count data. All code will be shared for reuse in your own projects.\nBy the end, participants will be able to choose appropriate models for their data, specify random effects that match their design, and implement reproducible analysis pipelines for publication-ready results.\nYou can check the full workshop details and register through the:\n\nConference page",
+    "crumbs": [
+      "Chieti's Workshop"
+    ]
+  },
+  {
+    "objectID": "Workshops/2026_BCCCD/index.html#pre-workshop-preparation",
+    "href": "Workshops/2026_BCCCD/index.html#pre-workshop-preparation",
+    "title": "DevStart Workshops",
+    "section": "Pre-Workshop Preparation",
+    "text": "Pre-Workshop Preparation\nTo ensure a smooth workshop experience, please install the required software and download necessary materials beforehand. All setup instructions and resources are available below:\n\nSoftware & Materials",
+    "crumbs": [
+      "Chieti's Workshop"
+    ]
+  },
+  {
+    "objectID": "Workshops/2026_BCCCD/index.html#contact-us",
+    "href": "Workshops/2026_BCCCD/index.html#contact-us",
+    "title": "DevStart Workshops",
+    "section": "Contact Us",
+    "text": "Contact Us\nIf you have any questions or need assistance with setup before the workshop, please contact us:\n\nFrancesco Poli: francesco.poli@mrc-cbu.cam.ac.uk\nTommaso Ghilardi: t.ghilardi@bbk.ac.uk",
+    "crumbs": [
+      "Chieti's Workshop"
+    ]
+  },
+  {
     "objectID": "Workshops/2026_Chieti/MaterialNeeded.html",
     "href": "Workshops/2026_Chieti/MaterialNeeded.html",
     "title": "Material needed",
@@ -166,6 +130,28 @@
     "crumbs": [
       "DevStart",
       "Needed Material"
+    ]
+  },
+  {
+    "objectID": "Workshops/2026_Chieti/Program.html",
+    "href": "Workshops/2026_Chieti/Program.html",
+    "title": "Program",
+    "section": "",
+    "text": "This is our planned program for the workshop. However, we believe in keeping things interactive and responsive to the group’s needs, so we’ll adapt the schedule and content based on questions, interests, and how things unfold during the sessions.\n\n\nLearn how to collect data\n9:00 - 10:00: Python setup and troubleshooting\nEnsure Python environment is properly configured. If time permits, we’ll introduce Positron.\n10:00 - 11:30: Introduction to eye-tracking\nCore concepts and practical considerations:\n\nHow eye-tracking works and main measurement principles\nScreen-based vs. glasses-based systems (we’ll focus on screen-based)\nEnvironmental factors: room setup, lighting, participant positioning\nInfant-specific considerations: attention span, engagement strategies, developmental changes in vision\nAvailable measures and their applications (fixations, saccades, pupil size, AOIs)\n\nBreak\n11:45 - 12:30: Create a study in PsychoPy (Part 1)\nBuilding the basics: create window, load and display stimuli.\nLunch\n13:45 - 14:30: Create a study in PsychoPy (Part 2)\nStructure trials and finalize your experiment.\n14:30 - 15:15: Q&A - Experimental design\nCollaborative discussion about your experimental ideas and PsychoPy implementation strategies.\n15:15 - 15:45: Basics of tobii_research\nBrief overview of the Python library that powers eye-tracker communication.\nBreak\n16:00 - 17:00: Calibration and data collection using DeToX\nWe’ll introduce DeToX, our Python package for controlling Tobii eye-trackers in developmental research. Then we’ll dive into hands-on practice with calibration procedures and live data collection.\n17:00 - 17:30: Q&A - Eye-tracking interaction Open discussion for any remaining questions or clarifications.\n\n\n\nPreprocess the collected data\n9:30 - 10:00: Recap and Q&A\nReview Day 1 concepts and address any questions before diving into data processing.\n10:00 - 11:30: Extracting fixations from raw data using I2MC\nLearn to identify fixations from raw gaze coordinates using the I2MC algorithm (Identification by 2-Means Clustering).\nBreak\n11:45 - 12:30: Eye-tracking measures\nOverview of common dependent variables: dwell time, first fixation, number of fixations and preprocessing concepts: TOI, AOI.\nLunch\n14:00 - 15:30: Extract measures of interest (Part 1)\nHands-on practice extracting measures from your processed data.\nBreak\n15:45 - 16:45: Extract measures of interest (Part 2)\nHands-on practice extracting measures from your processed data.\n16:45 - 17:30: Final Q&A and wrap-up\nAddress remaining questions and discuss next steps for implementing eye-tracking in your own research.",
+    "crumbs": [
+      "DevStart",
+      "Workshop Program"
+    ]
+  },
+  {
+    "objectID": "Workshops/2026_Chieti/Program.html#program",
+    "href": "Workshops/2026_Chieti/Program.html#program",
+    "title": "Program",
+    "section": "",
+    "text": "This is our planned program for the workshop. However, we believe in keeping things interactive and responsive to the group’s needs, so we’ll adapt the schedule and content based on questions, interests, and how things unfold during the sessions.\n\n\nLearn how to collect data\n9:00 - 10:00: Python setup and troubleshooting\nEnsure Python environment is properly configured. If time permits, we’ll introduce Positron.\n10:00 - 11:30: Introduction to eye-tracking\nCore concepts and practical considerations:\n\nHow eye-tracking works and main measurement principles\nScreen-based vs. glasses-based systems (we’ll focus on screen-based)\nEnvironmental factors: room setup, lighting, participant positioning\nInfant-specific considerations: attention span, engagement strategies, developmental changes in vision\nAvailable measures and their applications (fixations, saccades, pupil size, AOIs)\n\nBreak\n11:45 - 12:30: Create a study in PsychoPy (Part 1)\nBuilding the basics: create window, load and display stimuli.\nLunch\n13:45 - 14:30: Create a study in PsychoPy (Part 2)\nStructure trials and finalize your experiment.\n14:30 - 15:15: Q&A - Experimental design\nCollaborative discussion about your experimental ideas and PsychoPy implementation strategies.\n15:15 - 15:45: Basics of tobii_research\nBrief overview of the Python library that powers eye-tracker communication.\nBreak\n16:00 - 17:00: Calibration and data collection using DeToX\nWe’ll introduce DeToX, our Python package for controlling Tobii eye-trackers in developmental research. Then we’ll dive into hands-on practice with calibration procedures and live data collection.\n17:00 - 17:30: Q&A - Eye-tracking interaction Open discussion for any remaining questions or clarifications.\n\n\n\nPreprocess the collected data\n9:30 - 10:00: Recap and Q&A\nReview Day 1 concepts and address any questions before diving into data processing.\n10:00 - 11:30: Extracting fixations from raw data using I2MC\nLearn to identify fixations from raw gaze coordinates using the I2MC algorithm (Identification by 2-Means Clustering).\nBreak\n11:45 - 12:30: Eye-tracking measures\nOverview of common dependent variables: dwell time, first fixation, number of fixations and preprocessing concepts: TOI, AOI.\nLunch\n14:00 - 15:30: Extract measures of interest (Part 1)\nHands-on practice extracting measures from your processed data.\nBreak\n15:45 - 16:45: Extract measures of interest (Part 2)\nHands-on practice extracting measures from your processed data.\n16:45 - 17:30: Final Q&A and wrap-up\nAddress remaining questions and discuss next steps for implementing eye-tracking in your own research.",
+    "crumbs": [
+      "DevStart",
+      "Workshop Program"
     ]
   },
   {
@@ -207,6 +193,20 @@
     "crumbs": [
       "Chieti's Workshop"
     ]
+  },
+  {
+    "objectID": "Workshops/2026_DevWorkEye/index.html",
+    "href": "Workshops/2026_DevWorkEye/index.html",
+    "title": "DevStart Workshops",
+    "section": "",
+    "text": "Eye-tracking Workshop\n      for\n      Developmental scientists"
+  },
+  {
+    "objectID": "Workshops/2026_DevWorkEye/index.html#details-are-coming-soon",
+    "href": "Workshops/2026_DevWorkEye/index.html#details-are-coming-soon",
+    "title": "DevStart Workshops",
+    "section": "DETAILS ARE COMING SOON…",
+    "text": "DETAILS ARE COMING SOON…"
   },
   {
     "objectID": "Workshops/2026_ICIS/index.html",

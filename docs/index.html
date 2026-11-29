@@ -2,22 +2,25 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="keywords" content="devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy, eye-tracking-methodologies, cognitive-research, open-science, developmental-research">
-<meta name="description" content="DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, and programming for developmental science researchers. Learn to design experiments, collect and analyze data using open-source tools like Python and R, and implement best practices for research with infants and children. Browse our upcoming and past workshops.">
+<meta name="keywords" content="devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy, computational-modelling, reinforcement-learning, generative-network-models, eye-tracking-methodologies, cognitive-research, open-science, developmental-research">
+<meta name="description" content="DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, programming, and computational modelling for developmental and cognitive science researchers. Learn to design experiments, collect and analyze data using open-source tools like Python and R, and implement best practices for research with infants and children. Browse our upcoming and past workshops.">
 
 <title>DevStart Workshops</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,14 +42,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-f1a5c2bb43452cd3d80060817c0f5863.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c50fc2874fcac956595ffed77daae241.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-eec75065ec6cbc10b11afe804f73e6e1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b63b0edfed8d29c9e0c921a09b575a63.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,11 +101,11 @@ cookieconsent.run({
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -112,8 +116,7 @@ cookieconsent.run({
     <span class="navbar-title">DevStart Workshops</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -122,29 +125,15 @@ cookieconsent.run({
     <a class="nav-link" href="https://devstart.org/"> 
 <span class="menu-text">DevStart</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-current-workshops" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Current Workshops</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-current-workshops">    
-        <li>
-    <a class="dropdown-item" href="./Workshops/2026_Chieti/index.html">
- <span class="dropdown-text">Chieti University 2026</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#our-workshops"> 
+<span class="menu-text">Current Workshops</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./Workshops/2026_BCCCD/index.html">
- <span class="dropdown-text">BCCCD 2026</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./Workshops/2026_DevWorkEye/index.html">
- <span class="dropdown-text">Developmental Eye-tracking workshop 2026</span></a>
-  </li>  
-    </ul>
-  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -154,7 +143,7 @@ cookieconsent.run({
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -174,7 +163,7 @@ cookieconsent.run({
 <div>
   <div class="keywords">
     <div class="block-title">Keywords</div>
-    <p>devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy, eye-tracking-methodologies, cognitive-research, open-science, developmental-research</p>
+    <p>devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy, computational-modelling, reinforcement-learning, generative-network-models, eye-tracking-methodologies, cognitive-research, open-science, developmental-research</p>
   </div>
 </div>
 
@@ -182,87 +171,99 @@ cookieconsent.run({
 
 
 <p><img src="resources/LOGO_workshop.png" alt="DevStart Workshops Logo" style="float: right; margin-left: 20px;margin-right: 20px; margin-bottom: 20px; max-width: 200px;"><br></p>
-<p>DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, and programming for cognitive scientists. The topics of our workshops are always covered on <a href="devstart.org">DevStart</a> too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series). <br><br> This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources. <br><br><br></p>
-<section id="topics" class="level3">
-<h3 class="anchored" data-anchor-id="topics">Topics</h3>
-<p>Our workshops cover different topics including:</p>
-<details>
-<summary>
-Eye-Tracking
-</summary>
-<ul>
-<li>Design eye-tracking experiments (also for infants and children)</li>
-<li>Collect data using DeToX, our Python package for Tobii eye-trackers</li>
-<li>Preprocess data with fixation classification methods optimized for young participants</li>
-<li>Analyze gaze and pupil data</li>
-</ul>
+<p>DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, programming, and computational modelling for cognitive scientists. The topics of our workshops are always covered on <a href="https://devstart.org">DevStart</a> too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series). <br><br> This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources.</p>
+<details class="topics-explorer">
+  <summary>
+    <span>Explore our topics</span>
+    <svg class="topics-explorer-icon" viewbox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+  </summary>
+  <div class="topics-grid">
+
+    <section class="topic-card">
+      <h3 class="anchored">Eye-tracking</h3>
+      <p>From designing a study to analysing gaze, with a focus on testing infants and children.</p>
+      <ul>
+        <li>Design eye-tracking experiments, also for infants and children</li>
+        <li>Collect data with DeToX, our Python package for Tobii eye-trackers</li>
+        <li>Preprocess data with fixation classification methods optimised for young participants</li>
+        <li>Analyse gaze and pupil data</li>
+      </ul>
+    </section>
+
+    <section class="topic-card">
+      <h3 class="anchored">Statistical analysis</h3>
+      <p>Modern statistics for the nested, messy data that developmental and cognitive studies produce.</p>
+      <ul>
+        <li>Linear and generalised linear mixed-effects models</li>
+        <li>Bayesian modelling</li>
+        <li>Publication-ready data visualisation</li>
+      </ul>
+    </section>
+
+    <section class="topic-card">
+      <h3 class="anchored">Programming</h3>
+      <p>The coding skills behind every other topic, taught from scratch with open-source tools.</p>
+      <ul>
+        <li>First steps in Python and R, with no prior experience needed</li>
+        <li>Build and run experiments in PsychoPy</li>
+        <li>Set up reproducible coding environments and projects</li>
+      </ul>
+    </section>
+
+    <section class="topic-card">
+      <h3 class="anchored">Computational modelling</h3>
+      <p>Models as tools to infer the hidden processes behind what we observe, in behaviour and in the brain.</p>
+      <ul>
+        <li>Build reinforcement learning models as "artificial participants", fit them to behavioural data and compare them</li>
+        <li>Brain networks: graph theory and generative network models that grow brain-like connectomes</li>
+        <li>Recurrent neural networks wired like real brains, and how to compare them with brain data</li>
+      </ul>
+    </section>
+
+  </div>
+  <p class="topics-note">And we are working on expanding our themes and topics even further!</p>
 </details>
-<details>
-<summary>
-Statistical Analysis
-</summary>
-<ul>
-<li>Linear and generalized mixed-effects modelling</li>
-<li>Bayesian modelling</li>
-<li>Publication-ready data visualization</li>
-</ul>
-</details>
-<p>and we are working on expanding our themes and topics even further! <br></p>
-</section>
-<section id="our-workshops-past-and-future" class="level2">
-<h2 class="anchored" data-anchor-id="our-workshops-past-and-future">Our workshops, past and future</h2>
-<p>If you’re interested in our past events or you don’t want to miss our next ones, here’s a full list of our workshops:</p>
-<div class="timeline-wrapper">
+<section id="our-workshops" class="level2">
+<h2 class="anchored" data-anchor-id="our-workshops">Our workshops</h2>
+<div class="timeline-wrapper timeline-stacked">
   <div class="timeline-container">
 
-    <div class="timeline-item past" id="timeline-event-1">
+    <div class="timeline-item" id="timeline-event-9">
       <div class="timeline-date-container">
-        <div class="timeline-date">3-4 April, 2025</div>
-        <div class="timeline-location">Birkbeck Uni (London)</div>
+        <div class="timeline-date">5 Feb, 2027</div>
+        <div class="timeline-location">EXP 2027 (Pécs)</div>
       </div>
       <div class="timeline-center">
         <div class="timeline-line"></div>
         <div class="timeline-icon"></div>
       </div>
       <div class="timeline-content timeline-no-link">
-        <h3 class="anchored">Eye-tracking Workshop for Developmental Scientist</h3>
-        <p>Our first eye-tracking workshop designed to guide developmental researchers through the complete workflow, from collecting eye-tracking data with infants and children to preprocessing and analyzing gaze data</p>
+        <h3 class="anchored">Introduction to Statistical Modelling for Cognitive Science</h3>
+        <p>Covering linear models and generalised linear mixed-effects models, with a special focus on eye-tracking data. Participation in the conference is free of charge, and no registration fee will be required.</p>
+        <div class="timeline-badges"><span class="timeline-badge timeline-upcoming">Upcoming</span><a href="https://btk.pte.hu/en/vicelab/exp27" class="timeline-badge timeline-action" target="_blank" rel="noopener">Click to learn more</a></div>
       </div>
     </div>
 
-    <div class="timeline-item past" id="timeline-event-2">
+    <div class="timeline-item" id="timeline-event-8">
       <div class="timeline-date-container">
-        <div class="timeline-date">12-13 Jan, 2026</div>
-        <div class="timeline-location">Chieti Uni</div>
-      </div>
-      <div class="timeline-center">
-        <div class="timeline-line"></div>
-        <div class="timeline-icon"></div>
-      </div>
-      <a href="https://devstart.org/Workshops/Workshops/2026_Chieti/index.html" class="timeline-content">
-        <h3 class="anchored">A Practical Introduction to Eye-tracking for Developmental Science</h3>
-        <p>Practical workshop focused on designing and implementing developmental eye-tracking studies. Features the first introduction of the DeToX Python package for streamlined data collection with Tobii eye trackers</p>
-      </a>
-    </div>
-
-    <div class="timeline-item past" id="timeline-event-3">
-      <div class="timeline-date-container">
-        <div class="timeline-date">01-15-26</div>
+        <div class="timeline-date">7 Jan, 2027</div>
         <div class="timeline-location">BCCCD (Budapest)</div>
       </div>
       <div class="timeline-center">
         <div class="timeline-line"></div>
         <div class="timeline-icon"></div>
       </div>
-      <a href="https://devstart.org/Workshops/Workshops/2026_BCCCD/index.html" class="timeline-content">
-        <h3 class="anchored">Hands-on Generalized Mixed-Effects Models</h3>
-        <p>Pre-BCCCD 2026 conference workshop providing hands-on training in generalized mixed-effects models for analyzing developmental and longitudinal data</p>
-      </a>
+      <div class="timeline-content timeline-no-link">
+        <h3 class="anchored">An Introduction to Computational Modelling of Cognition</h3>
+        <p>BCCCD pre-conference workshop to understand, evaluate or start using computational models of cognition</p>
+        <div class="timeline-badges"><span class="timeline-badge timeline-upcoming">Upcoming</span><a href="https://bcccd.org/workshop.htm" class="timeline-badge timeline-action" target="_blank" rel="noopener">Click to register</a></div>
+      </div>
     </div>
 
-    <div class="timeline-item" id="timeline-event-4">
+  <div class="timeline-past is-collapsed" id="timeline-past" inert="">
+    <div class="timeline-item past" id="timeline-event-7">
       <div class="timeline-date-container">
-        <div class="timeline-date">06-07-26</div>
+        <div class="timeline-date">6 Jun, 2026</div>
         <div class="timeline-location">ICIS (Panama)</div>
       </div>
       <div class="timeline-center">
@@ -275,21 +276,145 @@ Statistical Analysis
       </a>
     </div>
 
+    <div class="timeline-item past" id="timeline-event-6">
+      <div class="timeline-date-container">
+        <div class="timeline-date">15 Jan, 2026</div>
+        <div class="timeline-location">BCCCD (Budapest)</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <a href="https://devstart.org/Workshops/Workshops/2026_BCCCD/index.html" class="timeline-content">
+        <h3 class="anchored">Hands-On Generalized Mixed-Effects Models</h3>
+        <p>BCCCD pre-conference workshop providing hands-on training in generalized mixed-effects models for analyzing developmental and longitudinal data</p>
+      </a>
+    </div>
+
+    <div class="timeline-item past" id="timeline-event-5">
+      <div class="timeline-date-container">
+        <div class="timeline-date">12-13 Jan, 2026</div>
+        <div class="timeline-location">Chieti University</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <a href="https://devstart.org/Workshops/Workshops/2026_Chieti/index.html" class="timeline-content">
+        <h3 class="anchored">A Practical Introduction to Eye-Tracking for Developmental Science</h3>
+        <p>Practical workshop focused on designing and implementing developmental eye-tracking studies. Features the first introduction of the DeToX Python package for streamlined data collection with Tobii eye trackers</p>
+      </a>
+    </div>
+
+    <div class="timeline-item past" id="timeline-event-4">
+      <div class="timeline-date-container">
+        <div class="timeline-date">3-4 Apr, 2025</div>
+        <div class="timeline-location">Birkbeck University (London)</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <div class="timeline-content timeline-no-link">
+        <h3 class="anchored">Eye-Tracking Workshop for Developmental Scientist</h3>
+        <p>Our first eye-tracking workshop designed to guide developmental researchers through the complete workflow, from collecting eye-tracking data with infants and children to preprocessing and analyzing gaze data</p>
+      </div>
+    </div>
+
+    <div class="timeline-item past" id="timeline-event-3">
+      <div class="timeline-date-container">
+        <div class="timeline-date">Jan, 2025</div>
+        <div class="timeline-location">BCCCD (Budapest)</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <div class="timeline-content timeline-no-link">
+        <h3 class="anchored">Analyzing Pupillometric Data in R: A Hands-On Tutorial</h3>
+        <p>BCCCD pre-conference workshop at Central European University, offering a hands-on tutorial on analyzing pupillometric data in R</p>
+      </div>
+    </div>
+
+    <div class="timeline-item past" id="timeline-event-2">
+      <div class="timeline-date-container">
+        <div class="timeline-date">Aug, 2024</div>
+        <div class="timeline-location">MPI-EVA (Leipzig)</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <a href="https://devstart.org/Workshops/Workshops/2024_BTG/index.html" class="timeline-content">
+        <h3 class="anchored">Hands-On: Eye-Tracking with Python</h3>
+        <p>Part of the Bridging the Technological Gap Workshop at the Max Planck Institute for Evolutionary Anthropology (EVA): how to run an eye-tracking study in Python, interact with the eye-tracker, and extract and visualize meaningful measures from raw gaze data</p>
+      </a>
+    </div>
+
+    <div class="timeline-item past" id="timeline-event-1">
+      <div class="timeline-date-container">
+        <div class="timeline-date">Jan, 2024</div>
+        <div class="timeline-location">BCCCD (Budapest)</div>
+      </div>
+      <div class="timeline-center">
+        <div class="timeline-line"></div>
+        <div class="timeline-icon"></div>
+      </div>
+      <div class="timeline-content timeline-no-link">
+        <h3 class="anchored">Python Fundamentals for Eye-Tracking Research</h3>
+        <p>BCCCD pre-conference workshop at Central European University, introducing the Python fundamentals needed for eye-tracking research</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="timeline-past-toggle-row">
+    <button type="button" class="timeline-past-toggle" aria-expanded="false" aria-controls="timeline-past"><span class="timeline-past-toggle-label">Past workshops</span><svg class="timeline-past-toggle-icon" viewbox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+  </div>
   </div>
 </div>
 
 <script>
   (() => {
-    const scrollTimelineToLatest = () => {
-      const timeline = document.querySelector('.timeline-wrapper');
-      if (!timeline) return;
-      timeline.scrollTop = timeline.scrollHeight;
-    };
+    const past = document.getElementById('timeline-past');
+    const toggle = document.querySelector('.timeline-past-toggle');
+    if (!past || !toggle) return;
 
-    document.addEventListener('DOMContentLoaded', () => {
-      requestAnimationFrame(scrollTimelineToLatest);
+    // Fade the green background to white exactly where the current workshops end
+    const wrapper = past.closest('.timeline-wrapper');
+    const setFadeEnd = () => {
+      const end = past.getBoundingClientRect().top - wrapper.getBoundingClientRect().top;
+      wrapper.style.setProperty('--timeline-fade-end', end + 'px');
+    };
+    setFadeEnd();
+    window.addEventListener('load', setFadeEnd);
+    window.addEventListener('resize', setFadeEnd);
+    const label = toggle.querySelector('.timeline-past-toggle-label');
+
+    toggle.addEventListener('click', () => {
+      const expanding = past.classList.contains('is-collapsed');
+      // Animate from the current height to the target height
+      past.style.maxHeight = past.offsetHeight + 'px';
+      requestAnimationFrame(() => {
+        if (expanding) {
+          past.classList.remove('is-collapsed');
+          past.removeAttribute('inert');
+          past.style.maxHeight = past.scrollHeight + 'px';
+        } else {
+          past.classList.add('is-collapsed');
+          past.setAttribute('inert', '');
+          past.style.maxHeight = '';
+        }
+      });
+      toggle.setAttribute('aria-expanded', String(expanding));
+      label.textContent = expanding ? 'Hide past workshops' : 'Past workshops';
     });
-    window.addEventListener('load', scrollTimelineToLatest);
+
+    // Once expanded, drop the fixed height so the list can reflow on resize
+    past.addEventListener('transitionend', (event) => {
+      if (event.propertyName === 'max-height' && !past.classList.contains('is-collapsed')) {
+        past.style.maxHeight = 'none';
+      }
+    });
   })();
 </script>
 </section>
@@ -385,7 +510,8 @@ Statistical Analysis
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -394,8 +520,69 @@ Statistical Analysis
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -409,6 +596,7 @@ Statistical Analysis
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -571,44 +759,54 @@ Statistical Analysis
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -706,6 +904,9 @@ Statistical Analysis
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

@@ -6,109 +6,79 @@ format:
 toc: false
 title: "DevStart Workshops"
 title-meta: "DevStart Workshops"
-description-meta: "DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, and programming for developmental science researchers. Learn to design experiments, collect and analyze data using open-source tools like Python and R, and implement best practices for research with infants and children. Browse our upcoming and past workshops."
-keywords: "devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy,  eye-tracking-methodologies, cognitive-research, open-science, developmental-research"
+description-meta: "DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, programming, and computational modelling for developmental and cognitive science researchers. Learn to design experiments, collect and analyze data using open-source tools like Python and R, and implement best practices for research with infants and children. Browse our upcoming and past workshops."
+keywords: "devstart, workshop, eye-tracking, developmental-science, open-source-tools, tobii-eye-trackers, python-experiments, r-data-analysis, mixed-effects-models, psychopy, computational-modelling, reinforcement-learning, generative-network-models, eye-tracking-methodologies, cognitive-research, open-science, developmental-research"
 ---
 
 <img src="resources/LOGO_workshop.png" alt="DevStart Workshops Logo" style="float: right; margin-left: 20px;margin-right: 20px; margin-bottom: 20px; max-width: 200px;"/><br>
 
-DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, and programming for cognitive scientists. The topics of our workshops are always covered on [DevStart](devstart.org) too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series). <br><br> This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources. <br><br><br>
+DevStart Workshops offer hands-on training in eye-tracking methodology, statistical analysis, programming, and computational modelling for cognitive scientists. The topics of our workshops are always covered on [DevStart](https://devstart.org) too. We run them both independently and as part of larger events (e.g., conferences, summer schools, or workshop series). <br><br> This website serves us as a hub to provide the participants of each specific workshop with all the relevant information, materials, and resources.
 
-### Topics
+```{=html}
+<details class="topics-explorer">
+  <summary>
+    <span>Explore our topics</span>
+    <svg class="topics-explorer-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </summary>
+  <div class="topics-grid">
 
-Our workshops cover different topics including:
+    <section class="topic-card">
+      <h3>Eye-tracking</h3>
+      <p>From designing a study to analysing gaze, with a focus on testing infants and children.</p>
+      <ul>
+        <li>Design eye-tracking experiments, also for infants and children</li>
+        <li>Collect data with DeToX, our Python package for Tobii eye-trackers</li>
+        <li>Preprocess data with fixation classification methods optimised for young participants</li>
+        <li>Analyse gaze and pupil data</li>
+      </ul>
+    </section>
 
-<details>
-<summary>Eye-Tracking</summary>
+    <section class="topic-card">
+      <h3>Statistical analysis</h3>
+      <p>Modern statistics for the nested, messy data that developmental and cognitive studies produce.</p>
+      <ul>
+        <li>Linear and generalised linear mixed-effects models</li>
+        <li>Bayesian modelling</li>
+        <li>Publication-ready data visualisation</li>
+      </ul>
+    </section>
 
-- Design eye-tracking experiments (also for infants and children)
-- Collect data using DeToX, our Python package for Tobii eye-trackers
-- Preprocess data with fixation classification methods optimized for young participants
-- Analyze gaze and pupil data
+    <section class="topic-card">
+      <h3>Programming</h3>
+      <p>The coding skills behind every other topic, taught from scratch with open-source tools.</p>
+      <ul>
+        <li>First steps in Python and R, with no prior experience needed</li>
+        <li>Build and run experiments in PsychoPy</li>
+        <li>Set up reproducible coding environments and projects</li>
+      </ul>
+    </section>
 
+    <section class="topic-card">
+      <h3>Computational modelling</h3>
+      <p>Models as tools to infer the hidden processes behind what we observe, in behaviour and in the brain.</p>
+      <ul>
+        <li>Build reinforcement learning models as "artificial participants", fit them to behavioural data and compare them</li>
+        <li>Brain networks: graph theory and generative network models that grow brain-like connectomes</li>
+        <li>Recurrent neural networks wired like real brains, and how to compare them with brain data</li>
+      </ul>
+    </section>
+
+  </div>
+  <p class="topics-note">And we are working on expanding our themes and topics even further!</p>
 </details>
+```
 
-<details>
-<summary>Statistical Analysis</summary>
-
-- Linear and generalized mixed-effects modelling
-- Bayesian modelling
-- Publication-ready data visualization
-
-</details>
-
-and we are working on expanding our themes and topics even further! 
-<br>
-
-## Our workshops, past and future
-
-If you're interested in our past events or you don't want to miss our next ones, here's a full list of our workshops:
+## Our workshops
 
 ```{r}
 #| label: timeline extraction from csv
 #| echo: false
 #| output: false
 
-library(readr)
+source("_R/timeline.R")
 
-# Read timeline data
-timeline_data <- read_csv("WorkshopsTimeline.csv", show_col_types = FALSE)
-
-# Build HTML string
-html_output <- '<div class="timeline-wrapper">\n  <div class="timeline-container">\n\n'
-
-# Generate timeline items
-for (i in 1:nrow(timeline_data)) {
-  item <- timeline_data[i, ]
-  
-  # Determine classes from each CSV row: TRUE = active/upcoming, FALSE = past
-  current_value <- toupper(trimws(as.character(item$current)))
-  is_current <- !is.na(item$current) && current_value %in% c("TRUE", "1", "YES")
-  classes <- "timeline-item"
-  if (!is_current) {
-    classes <- paste(classes, "past")
-  }
-
-  # Keep IDs unique even when several workshops are active/upcoming.
-  id_attr <- sprintf(' id="timeline-event-%s"', i)
-
-  # Build location HTML (if location column exists)
-  location_html <- ""
-  if ("location" %in% names(item) && !is.na(item$location)) {
-    location_html <- sprintf('        <div class="timeline-location">%s</div>\n', item$location)
-  }
-  
-  # Check if link exists and determine tag type
-  has_link <- !is.na(item$link) && item$link != ""
-  if (has_link) {
-    content_open <- sprintf('      <a href="%s" class="timeline-content">\n', item$link)
-    content_close <- '      </a>\n'
-  } else {
-    content_open <- '      <div class="timeline-content timeline-no-link">\n'
-    content_close <- '      </div>\n'
-  }
-  
-  # Build HTML for this item
-  html_output <- paste0(html_output,
-    sprintf('    <div class="%s"%s>\n', classes, id_attr),
-    '      <div class="timeline-date-container">\n',
-    sprintf('        <div class="timeline-date">%s</div>\n', item$date),
-    location_html,
-    '      </div>\n',
-    '      <div class="timeline-center">\n',
-    '        <div class="timeline-line"></div>\n',
-    '        <div class="timeline-icon"></div>\n',
-    '      </div>\n',
-    content_open,
-    sprintf('        <h3>%s</h3>\n', item$title),
-    sprintf('        <p>%s</p>\n', item$description),
-    content_close,
-    '    </div>\n\n'
-  )
-}
-
-# Close timeline wrapper
-html_output <- paste0(html_output, '  </div>\n</div>\n')
+# Newest workshops at the top, past workshops collapsed
+html_output <- build_timeline("WorkshopsTimeline.csv", newest_first = TRUE, collapse_past = TRUE)
 ```
 
 ```{=html}
@@ -118,16 +88,46 @@ html_output <- paste0(html_output, '  </div>\n</div>\n')
 ```{=html}
 <script>
   (() => {
-    const scrollTimelineToLatest = () => {
-      const timeline = document.querySelector('.timeline-wrapper');
-      if (!timeline) return;
-      timeline.scrollTop = timeline.scrollHeight;
-    };
+    const past = document.getElementById('timeline-past');
+    const toggle = document.querySelector('.timeline-past-toggle');
+    if (!past || !toggle) return;
 
-    document.addEventListener('DOMContentLoaded', () => {
-      requestAnimationFrame(scrollTimelineToLatest);
+    // Fade the green background to white exactly where the current workshops end
+    const wrapper = past.closest('.timeline-wrapper');
+    const setFadeEnd = () => {
+      const end = past.getBoundingClientRect().top - wrapper.getBoundingClientRect().top;
+      wrapper.style.setProperty('--timeline-fade-end', end + 'px');
+    };
+    setFadeEnd();
+    window.addEventListener('load', setFadeEnd);
+    window.addEventListener('resize', setFadeEnd);
+    const label = toggle.querySelector('.timeline-past-toggle-label');
+
+    toggle.addEventListener('click', () => {
+      const expanding = past.classList.contains('is-collapsed');
+      // Animate from the current height to the target height
+      past.style.maxHeight = past.offsetHeight + 'px';
+      requestAnimationFrame(() => {
+        if (expanding) {
+          past.classList.remove('is-collapsed');
+          past.removeAttribute('inert');
+          past.style.maxHeight = past.scrollHeight + 'px';
+        } else {
+          past.classList.add('is-collapsed');
+          past.setAttribute('inert', '');
+          past.style.maxHeight = '';
+        }
+      });
+      toggle.setAttribute('aria-expanded', String(expanding));
+      label.textContent = expanding ? 'Hide past workshops' : 'Past workshops';
     });
-    window.addEventListener('load', scrollTimelineToLatest);
+
+    // Once expanded, drop the fixed height so the list can reflow on resize
+    past.addEventListener('transitionend', (event) => {
+      if (event.propertyName === 'max-height' && !past.classList.contains('is-collapsed')) {
+        past.style.maxHeight = 'none';
+      }
+    });
   })();
 </script>
 ```
